@@ -2,6 +2,10 @@
 
 Maneja tu proyecto de Fremios Conecta desde tu asistente: chats, clientes, publicaciones, difusiones y resultados.
 
+## Claude, sin instalar nada
+
+Abre [Agregar Fremios a Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Fremios&connectorUrl=https%3A%2F%2Ffremios.com%2Fapi%2Fmcp), confirma e inicia sesión en Fremios. Sirve en la web, la app de escritorio y el celular.
+
 ## Claude Code
 
 ```

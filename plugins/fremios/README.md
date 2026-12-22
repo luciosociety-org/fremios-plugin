@@ -8,4 +8,11 @@ Para desconectarlo, entra en Fremios a Configuración, General, Asistentes conec
 
 [Aviso de privacidad](https://fremios.com/aviso-de-privacidad)
 
-Para instalarlo en Claude Code: `/plugin install fremios --marketplace luciosociety-org/fremios-plugin`
+Para usarlo en Claude sin instalar nada: [Agregar Fremios a Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Fremios&connectorUrl=https%3A%2F%2Ffremios.com%2Fapi%2Fmcp).
+
+Para instalarlo en Claude Code:
+
+```
+claude plugin marketplace add luciosociety-org/fremios-plugin
+claude plugin install fremios@fremios
+```
