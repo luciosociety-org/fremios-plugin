@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "fremios": { "type": "http", "url": "https://fremios.com/api/mcp" }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "fremios",
+  "owner": { "name": "Fremios", "email": "hola@fremios.com" },
+  "description": "Maneja tu negocio de Fremios desde tu asistente.",
+  "plugins": [
+    { "name": "fremios", "source": "./plugins/fremios", "description": "Chats, clientes, publicaciones y estadísticas de tu negocio en Fremios Conecta." }
+  ]
+}

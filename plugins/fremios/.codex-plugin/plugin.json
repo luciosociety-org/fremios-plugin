@@ -1,0 +1,33 @@
+{
+  "name": "fremios",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Chats, clientes, publicaciones y estadísticas de tu negocio en Fremios Conecta.",
+  "author": {
+    "name": "Fremios",
+    "email": "hola@fremios.com",
+    "url": "https://fremios.com"
+  },
+  "homepage": "https://fremios.com",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Fremios",
+    "shortDescription": "Fremios Conecta desde el chat",
+    "longDescription": "Revisa quién te escribió, contesta, programa publicaciones y consulta resultados. Tú eliges los permisos al conectar.",
+    "developerName": "Fremios",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://fremios.com",
+    "defaultPrompt": [
+      "¿Quién me escribió hoy y sigue sin respuesta?",
+      "Programa este video para mañana a las 6 de la tarde",
+      "¿Cómo le fue a mi última difusión?"
+    ],
+    "brandColor": "#F56B2C",
+    "privacyPolicyURL": "https://fremios.com/aviso-de-privacidad",
+    "termsOfServiceURL": "https://fremios.com/terminos-y-condiciones"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "fremios",
+  "displayName": "Fremios",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Chats, clientes, publicaciones y estadísticas de tu negocio en Fremios Conecta.",
+  "author": {
+    "name": "Fremios",
+    "email": "hola@fremios.com"
+  },
+  "homepage": "https://fremios.com",
+  "privacyPolicyUrl": "https://fremios.com/aviso-de-privacidad"
+}
