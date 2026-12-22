@@ -2,9 +2,9 @@
 
 Maneja tu proyecto de Fremios desde Claude o Codex. Pregunta quién te escribió, contesta chats, programa fotos y videos, y consulta clientes, difusiones y resultados.
 
-Al conectar inicias sesión en Fremios y eliges qué puede ver o hacer el asistente. Todo lo que sale a tus clientes o redes te lo muestra antes y espera tu confirmación. Las difusiones y plantillas solo se consultan.
+Al conectar inicias sesión en Fremios y eliges qué puede ver o hacer el asistente. Todo lo que sale a tus clientes o redes te lo muestra antes y espera tu confirmación. Puede crear, editar y eliminar plantillas de WhatsApp. Las difusiones solo se consultan.
 
-Para desconectarlo, entra en Fremios a Configuración, General, Asistentes conectados.
+Para desconectarlo, entra en Fremios a Configuración, Integraciones.
 
 [Aviso de privacidad](https://fremios.com/aviso-de-privacidad)
 
