@@ -2,7 +2,7 @@
   "name": "fremios",
   "version": "1.0.0",
   "license": "MIT",
-  "description": "Chats, clientes, publicaciones y estadísticas de tu negocio en Fremios Conecta.",
+  "description": "Chats, clientes, publicaciones y estadísticas de tu negocio en Fremios.",
   "author": {
     "name": "Fremios",
     "email": "hola@fremios.com",
@@ -12,7 +12,7 @@
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "Fremios",
-    "shortDescription": "Fremios Conecta desde el chat",
+    "shortDescription": "Fremios desde el chat",
     "longDescription": "Revisa quién te escribió, contesta, programa publicaciones y consulta resultados. Tú eliges los permisos al conectar.",
     "developerName": "Fremios",
     "category": "Productivity",

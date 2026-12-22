@@ -1,6 +1,6 @@
 # Fremios para Claude y Codex
 
-Maneja tu proyecto de Fremios Conecta desde tu asistente: chats, clientes, publicaciones, difusiones y resultados.
+Maneja tu proyecto de Fremios desde tu asistente: chats, clientes, publicaciones, difusiones y resultados.
 
 ## Claude, sin instalar nada
 
