@@ -1,8 +1,14 @@
 # Fremios
 
-Maneja tu proyecto de Fremios desde Claude o ChatGPT. Pregunta quién te escribió, contesta chats, programa fotos y videos, y consulta clientes, difusiones y resultados.
+Maneja tu proyecto de Fremios desde Claude o ChatGPT:
 
-Al conectar inicias sesión en Fremios y eliges qué puede ver o hacer el asistente. Todo lo que sale a tus clientes o redes te lo muestra antes y espera tu confirmación. Puede crear, editar y eliminar plantillas de WhatsApp. Las difusiones solo se consultan.
+- **Chats y clientes:** mira quién te escribió, contesta, reparte chats entre tu equipo y pausa la IA.
+- **Publicaciones:** sube fotos y videos, publica, programa, elimina y contesta comentarios.
+- **Comentario a mensaje:** crea y edita los mensajes que salen solos cuando alguien comenta una palabra o responde una historia.
+- **Asistente de IA:** cambia lo que sabe, contesta sus dudas y revisa lo que aprendió.
+- **Resultados:** consulta estadísticas, difusiones, cuentas conectadas y uso de tu plan.
+
+Al conectar inicias sesión en Fremios y eliges qué puede ver o hacer el asistente. Los mensajes, comentarios y publicaciones, y lo que se elimina, te los muestra antes y espera tu confirmación. Puede crear, editar y eliminar plantillas de WhatsApp. Las difusiones solo se consultan.
 
 Para desconectarlo, entra en Fremios a Configuración, Integraciones.
 

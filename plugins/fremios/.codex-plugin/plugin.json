@@ -1,8 +1,8 @@
 {
   "name": "fremios",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "license": "MIT",
-  "description": "Chats, clientes, publicaciones y estadísticas de tu negocio en Fremios.",
+  "description": "Chats, clientes, publicaciones, Comentario a mensaje y asistente de IA de tu negocio en Fremios.",
   "author": {
     "name": "Fremios",
     "email": "hola@fremios.com",
@@ -13,7 +13,7 @@
   "interface": {
     "displayName": "Fremios",
     "shortDescription": "Fremios desde el chat",
-    "longDescription": "Revisa quién te escribió, contesta, programa publicaciones y consulta resultados. Tú eliges los permisos al conectar.",
+    "longDescription": "Revisa quién te escribió, contesta, reparte chats, publica, contesta comentarios con mensajes automáticos y ajusta tu asistente de IA. Tú eliges los permisos al conectar.",
     "developerName": "Fremios",
     "category": "Productivity",
     "capabilities": [
@@ -24,7 +24,7 @@
     "defaultPrompt": [
       "¿Quién me escribió hoy y sigue sin respuesta?",
       "Programa este video para mañana a las 6 de la tarde",
-      "¿Cómo le fue a mi última difusión?"
+      "Cuando comenten PRECIO en mi último reel, mándales la información por mensaje"
     ],
     "brandColor": "#F56B2C",
     "privacyPolicyURL": "https://fremios.com/aviso-de-privacidad",

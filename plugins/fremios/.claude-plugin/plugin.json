@@ -1,9 +1,9 @@
 {
   "name": "fremios",
   "displayName": "Fremios",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "license": "MIT",
-  "description": "Chats, clientes, publicaciones y estadísticas de tu negocio en Fremios.",
+  "description": "Chats, clientes, publicaciones, Comentario a mensaje y asistente de IA de tu negocio en Fremios.",
   "author": {
     "name": "Fremios",
     "email": "hola@fremios.com"

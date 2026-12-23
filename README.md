@@ -1,6 +1,6 @@
 # Fremios para Claude y ChatGPT
 
-Maneja tu proyecto de Fremios desde tu asistente: chats, clientes, publicaciones, difusiones y resultados.
+Maneja tu proyecto de Fremios desde tu asistente: chats, clientes, publicaciones, Comentario a mensaje, tu asistente de IA y resultados.
 
 ## Claude, sin instalar nada
 

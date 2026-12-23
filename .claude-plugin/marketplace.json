@@ -3,6 +3,6 @@
   "owner": { "name": "Fremios", "email": "hola@fremios.com" },
   "description": "Maneja tu negocio de Fremios desde tu asistente.",
   "plugins": [
-    { "name": "fremios", "source": "./plugins/fremios", "description": "Chats, clientes, publicaciones y estadísticas de tu negocio en Fremios." }
+    { "name": "fremios", "source": "./plugins/fremios", "description": "Chats, clientes, publicaciones, Comentario a mensaje y asistente de IA de tu negocio en Fremios." }
   ]
 }
