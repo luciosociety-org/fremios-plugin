@@ -1,4 +1,4 @@
-# Fremios para Claude y Codex
+# Fremios para Claude y ChatGPT
 
 Maneja tu proyecto de Fremios desde tu asistente: chats, clientes, publicaciones, difusiones y resultados.
 
@@ -13,7 +13,7 @@ claude plugin marketplace add luciosociety-org/fremios-plugin
 claude plugin install fremios@fremios
 ```
 
-## Codex
+## ChatGPT, en tu computadora
 
 ```
 codex plugin marketplace add luciosociety-org/fremios-plugin
